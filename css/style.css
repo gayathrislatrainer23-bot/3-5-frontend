@@ -1,0 +1,29 @@
+body {
+    background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrOiG_CkbYfVzbVhn6CgQBbWAQJUUCxFLoK3dVuMvtByEeqvdTeVnm5JMZm-hGsELQejm61UKkE23xxxXm77S4f4ssoaWZTJhkp5uUKCE&s=10');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+h2 {
+    color: yellow;
+    background-color: black;
+}
+
+.text {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 25px;
+    font-weight: 900;
+    text-align:start;
+
+}
+
+#container {
+    width: 200px;
+    height: 200px;
+    background-image: url('../file/smile.jpg');
+    background-size: cover;
+    background-position: center;
+
+
+}
