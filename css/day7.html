@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>css layout</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            width: 200px;
+            height: 200px;
+            background-color: chartreuse;
+            display: inline;
+        }
+
+        .box {
+            width: 200px;
+            height: 200px;
+            background-color: chartreuse;
+            display: block;
+        }
+
+        .container-box {
+            width: 200px;
+            height: 200px;
+            background-color: rgb(220, 151, 122);
+            display: inline-block;
+
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">div1</div>
+    <span class="box">span</span>
+    <div class="container-box">inline block</div>
+    <div class="container-box">inline block</div>
+    <div class="container-box">inline block</div>
+</body>
+
+</html>
