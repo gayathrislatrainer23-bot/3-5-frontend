@@ -80,4 +80,92 @@ console.log('modulus',15%3)
    console.log(40 <= 40)
    console.log(40 >= 45)
 
+// logical operators
+console.log('1.',(10 + 5 > 12) && (8 % 2 === 0));  
+// true
+// not
+console.log(!true)
+console.log(!false)
+// 2
+console.log((20 - 10 == "10") || (5 * 2 < 5));
+// 3
+console.log(!((30 / 3) >= 15));
 
+// 4
+console.log((12 % 5 !== 2) && (8 + 2 === 10));
+
+// 5
+console.log((50 - 20 <= 25) || !(6 > 3));
+
+// 6
+console.log((7 * 5 === 35) && !(15 % 4 == 3));
+
+// 7
+console.log((100 / 4 >= 25) || (9 !== "9"));
+
+// 8
+console.log((18 + 2 === 20) && (15 - 5 > 12) || (8 % 3 == 2));
+
+// 9
+console.log(!((40 / 5) < 10) && (12 * 2 === 24));
+
+// 10
+console.log((25 % 4 == 1) && (30 / 2 === 15) && !(5 < 3));
+
+// Assignment
+
+// condition statement
+
+let age1 = 1
+if(age1>=18){
+   console.log('you are eligible for vote')
+}
+
+if(age1 >= 18){
+   console.log('you are eligible for vote')
+}else{
+      console.log('you are not eligible for vote')
+}
+
+//  check the number +ve or negative
+let number = 61
+    if(number >=0){
+      console.log('it is +ve number')
+    }else{
+         console.log('it is -ve number')
+    }
+
+//  check the number even or odd
+
+if(number%2 === 0){
+       console.log('it is an even number')
+}else{
+    console.log('it is an odd number')
+}
+// assignment operator
+
+let i= 10
+console.log(i)
+i +=10            //i+10
+console.log(i)
+i -=5
+console.log(i)
+i *=10
+console.log(i)
+i /=5
+console.log(i)
+
+//   1. your number is less than 10
+
+let color = 'orange'
+
+if(color === 'red'){
+   console.log('stop')
+}else if(color === 'yellow'){
+      console.log('Ready')
+
+}else if(color === 'green'){
+    console.log('go')
+}else{
+   console.log('invalid color')
+}
